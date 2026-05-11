@@ -1,0 +1,33 @@
+[package]
+name = "bytemap"
+version = "0.1.0"
+edition = "2024"
+description = "Arena-backed hash map for byte-string keys"
+license = "Apache-2.0"
+repository = "https://github.com/murrdb/bytemap"
+keywords = ["hashmap", "arena", "bytes"]
+categories = ["data-structures"]
+
+[dependencies]
+rustc-hash = "2"
+
+[dev-dependencies]
+ahash = "0.8"
+boomphf = "0.6"
+cedarwood = "0.4"
+compact_str = "0.9.0"
+hashbrown = "0.16.1"
+lean_string = "0.5.3"
+criterion = { version = "0.8", features = ["html_reports"] }
+frozen-collections = "0.9"
+fst = "0.4"
+ph = "0.11"
+rand = "0.10"
+
+[[bench]]
+name = "bench_build"
+harness = false
+
+[[bench]]
+name = "bench_get"
+harness = false
